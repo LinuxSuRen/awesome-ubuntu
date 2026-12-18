@@ -1,0 +1,6 @@
+name: Timeshift
+link: https://github.com/linuxmint/timeshift
+kind: System
+creator: Linux Mint
+desc: 系统快照与回滚，升级前先打一个
+install: apt install timeshift

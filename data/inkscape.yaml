@@ -1,0 +1,6 @@
+name: Inkscape
+link: https://inkscape.org/
+kind: Media
+creator: Inkscape
+desc: 矢量绘图，做图标与示意图
+install: flatpak org.inkscape.Inkscape

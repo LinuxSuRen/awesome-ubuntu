@@ -1,0 +1,6 @@
+name: tealdeer
+link: https://github.com/tealdeer-rs/tealdeer
+kind: CLI Tool
+creator: tealdeer-rs
+desc: Rust 版 tldr 客户端，速查命令示例
+install: cargo install tealdeer

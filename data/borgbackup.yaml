@@ -1,0 +1,6 @@
+name: BorgBackup
+link: https://borgbackup.readthedocs.io/
+kind: System
+creator: Borg
+desc: 去重压缩备份，适合长期归档
+install: apt install borgbackup

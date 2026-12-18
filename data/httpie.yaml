@@ -1,0 +1,6 @@
+name: HTTPie
+link: https://httpie.io/
+kind: CLI Tool
+creator: HTTPie
+desc: 人类友好的 HTTP 客户端，调试 API 顺手
+install: apt install httpie

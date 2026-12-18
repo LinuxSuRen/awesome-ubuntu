@@ -1,0 +1,6 @@
+name: Starship
+link: https://github.com/starship/starship
+kind: Terminal
+creator: Starship
+desc: 跨 Shell 的极简提示符，显示 Git 与语言版本
+install: 官方脚本

@@ -1,0 +1,6 @@
+name: Obsidian
+link: https://obsidian.md/
+kind: Desktop
+creator: Obsidian
+desc: 本地 Markdown 双链笔记，插件生态强
+install: flatpak md.obsidian.Obsidian

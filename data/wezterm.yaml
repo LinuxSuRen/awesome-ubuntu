@@ -1,0 +1,6 @@
+name: WezTerm
+link: https://github.com/wez/wezterm
+kind: Terminal
+creator: Wez Furlong
+desc: GPU 加速终端，跨平台，内置多路复用
+install: 官方 deb

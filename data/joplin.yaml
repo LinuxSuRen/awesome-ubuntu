@@ -1,0 +1,6 @@
+name: Joplin
+link: https://joplinapp.org/
+kind: Desktop
+creator: Joplin
+desc: 开源笔记与待办，支持端到端加密同步
+install: flatpak net.cozic.joplin_desktop

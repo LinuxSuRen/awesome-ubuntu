@@ -1,0 +1,6 @@
+name: VS Code
+link: https://code.visualstudio.com/
+kind: Developer
+creator: Microsoft
+desc: 主流代码编辑器，插件生态最大
+install: 官方 deb

@@ -1,0 +1,6 @@
+name: Engram
+link: https://github.com/Gentleman-Programming/engram
+kind: AI
+creator: Gentleman-Programming
+desc: 给 AI 编码代理的持久记忆，SQLite + FTS5 + MCP
+install: 官方二进制

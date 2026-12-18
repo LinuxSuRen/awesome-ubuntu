@@ -1,0 +1,6 @@
+name: Claude Code
+link: https://github.com/anthropics/claude-code
+kind: AI
+creator: Anthropic
+desc: Anthropic 官方终端编码代理
+install: npm i -g @anthropic-ai/claude-code

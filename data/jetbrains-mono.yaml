@@ -1,0 +1,6 @@
+name: JetBrains Mono
+link: https://www.jetbrains.com/lp/mono/
+kind: Font
+creator: JetBrains
+desc: 专为代码设计的等宽字体，连字清晰
+install: apt install fonts-jetbrains-mono

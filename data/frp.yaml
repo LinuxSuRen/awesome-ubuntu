@@ -1,0 +1,6 @@
+name: frp
+link: https://github.com/fatedier/frp
+kind: Network
+creator: fatedier
+desc: 内网穿透与反向代理，轻量易部署
+install: 官方二进制

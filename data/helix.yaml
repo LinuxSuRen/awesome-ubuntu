@@ -1,0 +1,6 @@
+name: Helix
+link: https://helix-editor.com/
+kind: Developer
+creator: Helix
+desc: 开箱即用的模态编辑器，内置 LSP 与语法高亮
+install: 官方二进制

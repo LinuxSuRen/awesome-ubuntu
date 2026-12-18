@@ -1,0 +1,6 @@
+name: yq
+link: https://github.com/mikefarah/yq
+kind: CLI Tool
+creator: mikefarah
+desc: YAML/JSON 查询与就地编辑
+install: snap install yq

@@ -1,0 +1,6 @@
+name: VirtualBox
+link: https://www.virtualbox.org/
+kind: Container
+creator: Oracle
+desc: 桌面虚拟机，临时跑 Windows 或测试系统
+install: apt install virtualbox

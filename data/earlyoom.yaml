@@ -1,0 +1,6 @@
+name: earlyoom
+link: https://github.com/rfjakob/earlyoom
+kind: System
+creator: rfjakob
+desc: 内存耗尽前主动结束进程，避免整机卡死
+install: apt install earlyoom

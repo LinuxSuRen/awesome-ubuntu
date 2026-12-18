@@ -1,0 +1,6 @@
+name: 万象拼音
+link: https://github.com/amzxyz/rime-wanxiang
+kind: Input Method
+creator: amzxyz
+desc: 带声调词库与语法模型的 Rime 方案，长句更准
+install: 放入 Rime 用户目录

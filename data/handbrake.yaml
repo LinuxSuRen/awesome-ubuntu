@@ -1,0 +1,6 @@
+name: HandBrake
+link: https://handbrake.fr/
+kind: Media
+creator: HandBrake
+desc: 视频转码与压缩，预设丰富
+install: flatpak fr.handbrake.ghb

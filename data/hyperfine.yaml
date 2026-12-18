@@ -1,0 +1,6 @@
+name: hyperfine
+link: https://github.com/sharkdp/hyperfine
+kind: CLI Tool
+creator: sharkdp
+desc: 命令行基准测试，比较两种写法谁更快
+install: apt install hyperfine

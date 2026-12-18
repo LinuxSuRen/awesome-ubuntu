@@ -1,0 +1,6 @@
+name: Open WebUI
+link: https://github.com/open-webui/open-webui
+kind: AI
+creator: Open WebUI
+desc: 自托管的类 ChatGPT 界面，可接 Ollama 与在线 API
+install: Docker 部署

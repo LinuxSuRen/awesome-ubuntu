@@ -1,0 +1,6 @@
+name: CopyQ
+link: https://hluk.github.io/CopyQ/
+kind: Desktop
+creator: hluk
+desc: 剪贴板历史管理，支持搜索与固定条目
+install: apt install copyq

@@ -1,0 +1,6 @@
+name: Déjà Dup
+link: https://gitlab.gnome.org/World/deja-dup
+kind: System
+creator: GNOME
+desc: 图形化备份，定时备份到本地或网盘
+install: apt install deja-dup

@@ -1,0 +1,6 @@
+name: LibreOffice
+link: https://www.libreoffice.org/
+kind: Desktop
+creator: The Document Foundation
+desc: 完整办公套件，兼容 Office 格式
+install: apt install libreoffice

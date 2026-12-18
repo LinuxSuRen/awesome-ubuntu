@@ -1,0 +1,6 @@
+name: kitty
+link: https://github.com/kovidgoyal/kitty
+kind: Terminal
+creator: Kovid Goyal
+desc: GPU 加速终端，启动快、脚本化配置
+install: apt install kitty

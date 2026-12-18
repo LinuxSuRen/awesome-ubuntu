@@ -1,0 +1,6 @@
+name: ImageMagick
+link: https://imagemagick.org/
+kind: Media
+creator: ImageMagick
+desc: 命令行图像处理，批量转换与裁剪
+install: apt install imagemagick

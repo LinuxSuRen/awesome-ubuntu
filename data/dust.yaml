@@ -1,0 +1,6 @@
+name: dust
+link: https://github.com/bootandy/dust
+kind: CLI Tool
+creator: bootandy
+desc: 直观的目录大小排行，du 的现代替代
+install: cargo install du-dust

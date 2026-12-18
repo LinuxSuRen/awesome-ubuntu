@@ -1,0 +1,6 @@
+name: ripgrep
+link: https://github.com/BurntSushi/ripgrep
+kind: CLI Tool
+creator: BurntSushi
+desc: 快速递归搜索，自动尊重 .gitignore
+install: apt install ripgrep

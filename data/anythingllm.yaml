@@ -1,0 +1,6 @@
+name: AnythingLLM
+link: https://anythingllm.com/
+kind: AI
+creator: Mintplex Labs
+desc: 本地知识库 + 多模型对话，RAG 开箱即用
+install: 官方 AppImage

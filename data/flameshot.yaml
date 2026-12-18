@@ -1,0 +1,6 @@
+name: Flameshot
+link: https://flameshot.org/
+kind: Desktop
+creator: Flameshot
+desc: 截图、标注与上传一条龙
+install: apt install flameshot

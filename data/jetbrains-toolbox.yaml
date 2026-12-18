@@ -1,0 +1,6 @@
+name: JetBrains Toolbox
+link: https://www.jetbrains.com/toolbox-app/
+kind: Developer
+creator: JetBrains
+desc: 统一安装和升级 IntelliJ、GoLand、PyCharm 等 IDE
+install: 官方 AppImage

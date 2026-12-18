@@ -1,0 +1,6 @@
+name: Zellij
+link: https://github.com/zellij-org/zellij
+kind: Terminal
+creator: Zellij
+desc: 现代终端复用器，内置布局与快捷键提示
+install: 官方二进制

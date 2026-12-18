@@ -1,0 +1,6 @@
+name: Ulauncher
+link: https://ulauncher.io/
+kind: Desktop
+creator: Ulauncher
+desc: 键盘快速启动器，支持扩展与自定义动作
+install: 官方 deb

@@ -1,0 +1,6 @@
+name: Multipass
+link: https://multipass.run/
+kind: Container
+creator: Canonical
+desc: 一条命令启动 Ubuntu 虚拟机，测试环境方便
+install: snap install multipass

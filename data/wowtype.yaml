@@ -1,0 +1,6 @@
+name: WowType
+link: https://github.com/Gloridust/WowType
+kind: Input Method
+creator: Gloridust
+desc: 微信输入法风格的 fcitx5 拼音：整句模型、错键纠正、离线语音与翻译
+install: 官方 deb

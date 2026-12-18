@@ -1,0 +1,6 @@
+name: lazygit
+link: https://github.com/jesseduffield/lazygit
+kind: Developer
+creator: Jesse Duffield
+desc: 终端 Git TUI，提交、分支与冲突可视化
+install: 官方二进制

@@ -1,0 +1,6 @@
+name: zram-generator
+link: https://github.com/systemd/zram-generator
+kind: System
+creator: systemd
+desc: 用压缩内存做 swap，低内存机器更流畅
+install: apt install systemd-zram-generator

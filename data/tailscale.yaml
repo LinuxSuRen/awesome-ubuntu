@@ -1,0 +1,6 @@
+name: Tailscale
+link: https://tailscale.com/
+kind: Network
+creator: Tailscale
+desc: 基于 WireGuard 的零配置组网，远程访问内网设备
+install: 官方脚本

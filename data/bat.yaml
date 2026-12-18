@@ -1,0 +1,6 @@
+name: bat
+link: https://github.com/sharkdp/bat
+kind: CLI Tool
+creator: sharkdp
+desc: 带语法高亮和 Git 标注的 cat
+install: apt install bat

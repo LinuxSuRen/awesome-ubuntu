@@ -1,0 +1,6 @@
+name: DBeaver
+link: https://dbeaver.io/
+kind: Developer
+creator: DBeaver
+desc: 通用数据库客户端，几乎支持所有数据库
+install: flatpak io.dbeaver.DBeaverCommunity

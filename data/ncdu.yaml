@@ -1,0 +1,6 @@
+name: ncdu
+link: https://dev.yorhel.nl/ncdu
+kind: CLI Tool
+creator: Yorhel
+desc: 交互式磁盘占用分析，找大目录很快
+install: apt install ncdu

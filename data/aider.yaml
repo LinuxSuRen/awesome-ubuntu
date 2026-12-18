@@ -1,0 +1,6 @@
+name: Aider
+link: https://aider.chat/
+kind: AI
+creator: Aider
+desc: 终端里的 AI 结对编程，直接改你的仓库
+install: uv tool install aider-chat

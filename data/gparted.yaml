@@ -1,0 +1,6 @@
+name: GParted
+link: https://gparted.org/
+kind: System
+creator: GParted
+desc: 图形化分区管理，调整与检查文件系统
+install: apt install gparted

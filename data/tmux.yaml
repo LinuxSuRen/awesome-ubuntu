@@ -1,0 +1,6 @@
+name: tmux
+link: https://github.com/tmux/tmux
+kind: Terminal
+creator: tmux
+desc: 终端复用器：分屏、会话保持、SSH 断线恢复
+install: apt install tmux

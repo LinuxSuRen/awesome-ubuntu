@@ -1,0 +1,6 @@
+name: fzf
+link: https://github.com/junegunn/fzf
+kind: Terminal
+creator: junegunn
+desc: 模糊查找器，可接入历史、文件与 Git 分支
+install: apt install fzf

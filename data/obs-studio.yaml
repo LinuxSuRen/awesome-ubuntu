@@ -1,0 +1,6 @@
+name: OBS Studio
+link: https://obsproject.com/
+kind: Media
+creator: OBS
+desc: 录屏与直播，支持场景与多源
+install: flatpak com.obsproject.Studio

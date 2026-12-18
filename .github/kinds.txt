@@ -1,0 +1,13 @@
+# kind 白名单：README.tpl 的 $icons / $descs 与 data/*.yaml 的 kind 必须与这里一致
+AI
+CLI Tool
+Container
+Desktop
+Developer
+Font
+Input Method
+Media
+Network
+Resource
+System
+Terminal

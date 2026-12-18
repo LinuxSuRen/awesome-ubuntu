@@ -1,0 +1,6 @@
+name: Chatbox
+link: https://chatboxai.app/
+kind: AI
+creator: Chatbox
+desc: 多模型桌面客户端，本地与在线 API 都支持
+install: 官方 AppImage

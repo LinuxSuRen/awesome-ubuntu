@@ -1,0 +1,6 @@
+name: Remmina
+link: https://remmina.org/
+kind: Network
+creator: Remmina
+desc: 多协议远程桌面：RDP、VNC、SSH、SPICE
+install: apt install remmina

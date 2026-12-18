@@ -1,0 +1,6 @@
+name: Podman
+link: https://podman.io/
+kind: Container
+creator: Podman
+desc: 无守护进程容器，兼容 Docker CLI
+install: apt install podman

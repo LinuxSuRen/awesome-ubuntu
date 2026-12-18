@@ -1,0 +1,6 @@
+name: fnm
+link: https://github.com/Schniz/fnm
+kind: Developer
+creator: Schniz
+desc: 快速的 Node 版本管理器，支持 .node-version
+install: 官方脚本

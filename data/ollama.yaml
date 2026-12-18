@@ -1,0 +1,6 @@
+name: Ollama
+link: https://ollama.com/
+kind: AI
+creator: Ollama
+desc: 本地一键跑大模型，提供兼容 OpenAI 的 API
+install: 官方脚本

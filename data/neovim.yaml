@@ -1,0 +1,6 @@
+name: Neovim
+link: https://neovim.io/
+kind: Developer
+creator: Neovim
+desc: 现代化 Vim，Lua 配置与内置 LSP
+install: apt install neovim

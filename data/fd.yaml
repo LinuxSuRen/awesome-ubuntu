@@ -1,0 +1,6 @@
+name: fd
+link: https://github.com/sharkdp/fd
+kind: CLI Tool
+creator: sharkdp
+desc: 更友好的 find 替代品，语法简单速度快
+install: apt install fd-find

@@ -1,0 +1,6 @@
+name: Extension Manager
+link: https://github.com/mjakeman/extension-manager
+kind: Desktop
+creator: Matt Jakeman
+desc: 图形化安装与管理 GNOME Shell 扩展
+install: flatpak com.mattjakeman.ExtensionManager

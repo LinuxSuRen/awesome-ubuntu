@@ -1,0 +1,6 @@
+name: OpenCode
+link: https://github.com/sst/opencode
+kind: AI
+creator: SST
+desc: 开源终端 AI 编码代理，支持多模型
+install: 官方安装脚本

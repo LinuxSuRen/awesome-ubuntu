@@ -1,0 +1,6 @@
+name: Nmap
+link: https://nmap.org/
+kind: Network
+creator: Nmap
+desc: 网络扫描与端口探测，排障与安全审计常用
+install: apt install nmap

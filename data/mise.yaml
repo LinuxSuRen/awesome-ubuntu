@@ -1,0 +1,6 @@
+name: mise
+link: https://mise.jdx.dev/
+kind: Developer
+creator: mise
+desc: 统一管理 Node、Python、Go 等语言版本
+install: 官方脚本

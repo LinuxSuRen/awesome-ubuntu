@@ -1,0 +1,6 @@
+name: Wireshark
+link: https://www.wireshark.org/
+kind: Network
+creator: Wireshark
+desc: 抓包与协议分析，定位网络问题
+install: apt install wireshark

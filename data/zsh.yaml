@@ -1,0 +1,6 @@
+name: Zsh
+link: https://www.zsh.org/
+kind: Terminal
+creator: Zsh
+desc: 强大的交互式 Shell，配合 oh-my-zsh 使用
+install: apt install zsh

@@ -1,0 +1,6 @@
+name: Noto Sans CJK
+link: https://github.com/notofonts/noto-cjk
+kind: Font
+creator: Google / Adobe
+desc: 思源黑体，中文显示的基础字体
+install: apt install fonts-noto-cjk

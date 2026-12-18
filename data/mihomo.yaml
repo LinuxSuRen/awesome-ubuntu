@@ -1,0 +1,6 @@
+name: mihomo
+link: https://github.com/MetaCubeX/mihomo
+kind: Network
+creator: MetaCubeX
+desc: Clash 内核，支持规则分流与 TUN 模式
+install: 官方二进制

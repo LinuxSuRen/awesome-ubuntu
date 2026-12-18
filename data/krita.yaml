@@ -1,0 +1,6 @@
+name: Krita
+link: https://krita.org/
+kind: Media
+creator: Krita
+desc: 数字绘画，笔刷与图层体验好
+install: flatpak org.kde.krita

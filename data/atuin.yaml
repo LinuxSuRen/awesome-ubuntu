@@ -1,0 +1,6 @@
+name: Atuin
+link: https://github.com/atuinsh/atuin
+kind: Terminal
+creator: Atuin
+desc: 加密同步 Shell 历史，跨机器搜索命令
+install: 官方脚本

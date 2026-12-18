@@ -1,0 +1,6 @@
+name: Kdenlive
+link: https://kdenlive.org/
+kind: Media
+creator: KDE
+desc: 视频剪辑，多轨与代理剪辑
+install: flatpak org.kde.kdenlive

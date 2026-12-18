@@ -1,0 +1,6 @@
+name: RustDesk
+link: https://rustdesk.com/
+kind: Network
+creator: RustDesk
+desc: 开源自托管远程桌面，跨平台
+install: flatpak com.rustdesk.RustDesk

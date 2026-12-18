@@ -1,0 +1,6 @@
+name: VLC
+link: https://www.videolan.org/vlc/
+kind: Media
+creator: VideoLAN
+desc: 全格式播放器，几乎什么都能放
+install: apt install vlc

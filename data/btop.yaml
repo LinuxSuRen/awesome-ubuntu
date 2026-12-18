@@ -1,0 +1,6 @@
+name: btop
+link: https://github.com/aristocratos/btop
+kind: CLI Tool
+creator: aristocratos
+desc: 高颜值系统资源监控，CPU/内存/磁盘/网络
+install: apt install btop

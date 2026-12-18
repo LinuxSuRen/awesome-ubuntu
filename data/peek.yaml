@@ -1,0 +1,6 @@
+name: Peek
+link: https://github.com/phw/peek
+kind: Desktop
+creator: Philipp Wolfer
+desc: 录制 GIF 与短视频，做演示和 issue 附件方便
+install: apt install peek

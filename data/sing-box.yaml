@@ -1,0 +1,6 @@
+name: sing-box
+link: https://sing-box.sagernet.org/
+kind: Network
+creator: SagerNet
+desc: 通用代理平台，协议覆盖全
+install: 官方二进制

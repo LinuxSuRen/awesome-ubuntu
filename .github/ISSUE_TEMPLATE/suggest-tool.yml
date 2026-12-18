@@ -1,0 +1,45 @@
+name: 推荐软件或配置
+description: 推荐一个适合 Ubuntu 工作电脑的软件、配置或踩坑经验
+title: "suggest: "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 名称
+      placeholder: 例如 WowType
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: 官方链接
+      placeholder: https://github.com/...
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 分类
+      options:
+        - AI
+        - CLI Tool
+        - Container
+        - Desktop
+        - Developer
+        - Font
+        - Input Method
+        - Media
+        - Network
+        - Resource
+        - System
+        - Terminal
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 推荐理由
+      description: 它解决什么问题？在 Ubuntu 上有什么坑或注意事项？
+    validations:
+      required: true

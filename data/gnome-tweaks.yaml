@@ -1,0 +1,6 @@
+name: GNOME Tweaks
+link: https://gitlab.gnome.org/GNOME/gnome-tweaks
+kind: Desktop
+creator: GNOME
+desc: 调整 GNOME 字体、主题、窗口按钮等细节
+install: apt install gnome-tweaks

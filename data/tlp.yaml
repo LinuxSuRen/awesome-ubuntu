@@ -1,0 +1,6 @@
+name: TLP
+link: https://linrunner.de/tlp/
+kind: System
+creator: TLP
+desc: 笔记本电源管理，延长续航降低发热
+install: apt install tlp

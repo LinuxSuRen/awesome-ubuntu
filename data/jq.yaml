@@ -1,0 +1,6 @@
+name: jq
+link: https://jqlang.github.io/jq/
+kind: CLI Tool
+creator: jqlang
+desc: 命令行 JSON 处理必备，过滤与转换都靠它
+install: apt install jq

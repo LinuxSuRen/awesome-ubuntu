@@ -1,0 +1,6 @@
+name: Bruno
+link: https://www.usebruno.com/
+kind: Developer
+creator: Bruno
+desc: 离线优先的 API 调试客户端，集合可入库
+install: flatpak com.usebruno.Bruno

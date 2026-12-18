@@ -1,0 +1,6 @@
+name: Incus
+link: https://linuxcontainers.org/incus/
+kind: Container
+creator: Linux Containers
+desc: 系统容器与虚拟机管理，LXD 的社区继任者
+install: 官方源

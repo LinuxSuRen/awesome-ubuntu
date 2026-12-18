@@ -1,0 +1,6 @@
+name: LM Studio
+link: https://lmstudio.ai/
+kind: AI
+creator: LM Studio
+desc: 图形化本地模型下载、运行与对话
+install: 官方 AppImage

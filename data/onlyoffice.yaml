@@ -1,0 +1,6 @@
+name: ONLYOFFICE
+link: https://www.onlyoffice.com/
+kind: Desktop
+creator: ONLYOFFICE
+desc: 兼容性更好的办公套件，适合多人协作
+install: flatpak org.onlyoffice.desktopeditors

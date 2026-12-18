@@ -1,0 +1,6 @@
+name: virt-manager
+link: https://virt-manager.org/
+kind: Container
+creator: virt-manager
+desc: KVM/QEMU 图形管理，性能接近原生
+install: apt install virt-manager

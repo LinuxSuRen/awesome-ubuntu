@@ -1,0 +1,6 @@
+name: Restic
+link: https://restic.net/
+kind: System
+creator: restic
+desc: 加密增量备份到本地或对象存储
+install: apt install restic

@@ -1,0 +1,6 @@
+name: GIMP
+link: https://www.gimp.org/
+kind: Media
+creator: GIMP
+desc: 图像编辑与修图，插件可扩展
+install: flatpak org.gimp.GIMP

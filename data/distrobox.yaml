@@ -1,0 +1,6 @@
+name: Distrobox
+link: https://github.com/89luca89/distrobox
+kind: Container
+creator: 89luca89
+desc: 用容器运行其他发行版的工具链
+install: apt install distrobox

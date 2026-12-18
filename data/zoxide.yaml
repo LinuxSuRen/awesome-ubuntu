@@ -1,0 +1,6 @@
+name: zoxide
+link: https://github.com/ajeetdsouza/zoxide
+kind: Terminal
+creator: ajeetdsouza
+desc: 智能 cd，按访问频率快速跳转目录
+install: apt install zoxide

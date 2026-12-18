@@ -1,0 +1,6 @@
+name: mpv
+link: https://mpv.io/
+kind: Media
+creator: mpv
+desc: 轻量高性能播放器，脚本扩展能力强
+install: apt install mpv

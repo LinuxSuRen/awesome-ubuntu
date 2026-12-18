@@ -1,0 +1,6 @@
+name: eza
+link: https://github.com/eza-community/eza
+kind: CLI Tool
+creator: eza-community
+desc: 现代 ls：图标、Git 状态、树形视图
+install: apt install eza

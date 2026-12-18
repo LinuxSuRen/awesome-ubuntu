@@ -1,0 +1,6 @@
+name: procs
+link: https://github.com/dalance/procs
+kind: CLI Tool
+creator: dalance
+desc: 现代 ps，彩色输出与字段筛选
+install: cargo install procs

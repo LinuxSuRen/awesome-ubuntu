@@ -1,0 +1,6 @@
+name: Rime 雾凇拼音
+link: https://github.com/iDvel/rime-ice
+kind: Input Method
+creator: iDvel
+desc: 长期维护的简体词库与 Rime 配置，稳定省心
+install: 放入 Rime 用户目录

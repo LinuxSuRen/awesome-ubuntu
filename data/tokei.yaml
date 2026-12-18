@@ -1,0 +1,6 @@
+name: tokei
+link: https://github.com/XAMPPRocky/tokei
+kind: CLI Tool
+creator: XAMPPRocky
+desc: 统计代码行数、语言与注释占比
+install: cargo install tokei

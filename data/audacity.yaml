@@ -1,0 +1,6 @@
+name: Audacity
+link: https://www.audacityteam.org/
+kind: Media
+creator: Audacity
+desc: 音频录制、剪辑与降噪
+install: flatpak org.audacityteam.Audacity

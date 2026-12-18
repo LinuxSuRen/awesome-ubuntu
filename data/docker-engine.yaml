@@ -1,0 +1,6 @@
+name: Docker Engine
+link: https://docs.docker.com/engine/
+kind: Container
+creator: Docker
+desc: 容器运行时与 Compose 插件，官方 apt 源
+install: 官方 apt 源

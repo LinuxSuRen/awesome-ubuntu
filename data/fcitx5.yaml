@@ -1,0 +1,6 @@
+name: Fcitx5
+link: https://github.com/fcitx/fcitx5
+kind: Input Method
+creator: Fcitx
+desc: 轻量输入法框架，插件生态丰富，X11 与 Wayland 都稳
+install: apt install fcitx5

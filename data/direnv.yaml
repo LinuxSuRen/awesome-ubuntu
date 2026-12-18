@@ -1,0 +1,6 @@
+name: direnv
+link: https://github.com/direnv/direnv
+kind: Terminal
+creator: direnv
+desc: 进入目录时自动加载环境变量，项目隔离省心
+install: apt install direnv

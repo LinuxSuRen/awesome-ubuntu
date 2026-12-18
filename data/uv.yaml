@@ -1,0 +1,6 @@
+name: uv
+link: https://docs.astral.sh/uv/
+kind: Developer
+creator: Astral
+desc: 极快的 Python 包与项目管理器
+install: 官方脚本
